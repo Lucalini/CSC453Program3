@@ -1,0 +1,5 @@
+CSC 453 Program 3
+Luca Verweyen and Sammy Paykel
+
+How to Run:
+We created our program in Python, and made sure it is executable on a Unix machine. Use the following command structure: ./memSim reference.txt 16 LRU
